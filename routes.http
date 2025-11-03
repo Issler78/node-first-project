@@ -1,0 +1,27 @@
+POST http://localhost:8000/videos
+Content-Type: application/json
+
+{
+    "title": "Vídeo 01",
+    "description": "Esse é o vídeo 01",
+    "duration": 100
+}
+
+###
+
+GET http://localhost:8000/videos
+
+###
+
+PUT http://localhost:8000/videos/c92e7a36-8f20-4799-9486-df6e7e8e2829
+Content-Type: application/json
+
+{
+    "title": "Vídeo 02",
+    "description": "Esse é o vídeo 02",
+    "duration": 100
+}
+
+###
+
+DELETE http://localhost:8000/videos/c92e7a36-8f20-4799-9486-df6e7e8e2829
